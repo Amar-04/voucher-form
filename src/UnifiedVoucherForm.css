@@ -1,0 +1,59 @@
+/* Form card */
+.form-card{
+  max-width: 80vw;
+  margin: 0 auto;
+  padding: 32px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  box-sizing: border-box;
+}
+
+/* Grid helpers */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+
+/* Save button baseline; dynamic background is set inline */
+.save-btn{
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* Inputs/selects/textarea baseline to reduce inline duplication */
+.form-card input[type="text"],
+.form-card input[type="number"],
+.form-card input[type="date"],
+.form-card input[type="file"],
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #f8fafc;
+  color: #1e293b;
+  outline: none;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+/* Slight variations for areas that had white background */
+.form-card .faded-white {
+  background-color: #ffffff;
+}
+
+/* Responsive rules */
+@media (max-width: 720px) {
+    .main { padding: 0px; }
+  .form-card { padding: 20px; max-width: 95vw; }
+  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .save-btn { padding: 12px; font-size: 16px; }
+}
